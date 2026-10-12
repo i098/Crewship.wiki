@@ -6,4 +6,4 @@ This wiki copies no documentation. The [`docs/`](https://github.com/i098/Crewshi
 - To set up a host, see [Set up a host](https://github.com/i098/Crewship/blob/main/SETUP.md): an AI agent follows it with you.
 - To find a topic, use the [Docs table](https://github.com/i098/Crewship#docs) in the README or the sidebar.
 - To ask a question, use [Q&A](https://github.com/i098/Crewship/discussions/categories/q-a). To propose a change, use [Ideas](https://github.com/i098/Crewship/discussions/categories/ideas). To report a bug, open an [issue](https://github.com/i098/Crewship/issues).
-- To see how the crew board is built, read the [crewboard README](https://github.com/i098/Crewship/blob/main/crewboard/README.md).
+- To see how the crew board is built, read the [crewboard README](https://github.com/i098/Crewship/blob/main/apps/crewboard/README.md).
